@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Basic meta setup -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <!-- Page title -->
+  <title>Nana Kwaku Boakye Dua</title>
+
+  <!-- SEO-friendly description -->
+  <meta name="description" content="Nana Kay — Computer Science student, web developer, cybersecurity learner, and tech content creator (King Kay)." />
+
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ================= HEADER / HERO SECTION ================= -->
+  <header class="site-header" id="top">
+    <!-- Navigation bar -->
+    <nav class="nav container">
+      <!-- Logo and brand name -->
+      <a class="logo" href="index.html">
+        <img src="PP.JPG" alt="Nana Kwaku Boakye Dua Logo" class="logo-img" />
+        <span class="brand">Nana Kwaku Boakye Dua</span>
+      </a>
+
+      <!-- Toggle button for mobile nav -->
+      <button class="nav-toggle" aria-label="Open navigation">☰</button>
+
+      <!-- Navigation links -->
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#content">Content</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero container">
+      <div class="hero-left">
+        <p class="eyebrow">I’m</p>
+        <h1 class="hero-title">
+          <span class="name">Nana Kwaku Boakye Dua a</span>
+          <span class="typewriter" id="typewriter"></span>
+        </h1>
+        <p class="hero-sub">
+          Computer Science student • Web developer • 2nd Year Cybersecurity Student • Tech creator (King Kay)
+        </p>
+
+        <div class="hero-ctas">
+          <a class="btn primary" href="#projects">Explore Work</a>
+          <a class="btn ghost" 
+            href="http://www.youtube.com/@kingkay4real" 
+            target="_blank" 
+            rel="noopener noreferrer">
+            Watch on YouTube
+          </a>
+        </div>
+
+        <ul class="meta">
+          <li><strong>Location</strong><span>Ghana</span></li>
+          <li><strong>Focus</strong><span>Web • C++ • Kali Linux • Video</span></li>
+          <li><strong>Contact</strong><span>hello@nana-kay.com</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-right">
+        <div class="card-stack" aria-hidden="true">
+          <div class="card card-1">Web Dev</div>
+          <div class="card card-2">C++</div>
+          <div class="card card-3">Kali Labs</div>
+          <div class="card card-4">YouTube</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-bg">
+      <div class="bg-blob blob-1"></div>
+      <div class="bg-blob blob-2"></div>
+      <div class="bg-grid"></div>
+    </div>
+  </header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main>
+    <!-- ABOUT SECTION -->
+    <section id="about" class="container section about reveal">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I’m <strong>Nana Kay</strong>, a Computer Science student based in Ghana...</p>
+          <p>Currently learning Python & advancing my C++ skills...</p>
+          <p>Outside code: I’m building my personal brand...</p>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat"><div class="stat-num">2nd</div><div class="stat-label">Year (University)</div></div>
+          <div class="stat"><div class="stat-num">8+</div><div class="stat-label">Courses I study</div></div>
+          <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Ambition</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="container section skills reveal">
+      <h2>Skills & Tech Stack</h2>
+      <div class="skill-grid">
+        <div class="skill-card"><h3>Programming</h3><p>C++, Python, JavaScript</p></div>
+        <div class="skill-card"><h3>Web</h3><p>HTML, CSS, JS, GitHub, Hosting</p></div>
+        <div class="skill-card"><h3>Cybersecurity</h3><p>Kali Linux, Network Tools, Labs</p></div>
+        <div class="skill-card"><h3>Content</h3><p>Video Editing, YouTube, Thumbnails</p></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="container section projects reveal">
+      <h2>Projects</h2>
+      <p class="muted">Small, practical projects I build while learning...</p>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="thumb" style="background-image:linear-gradient(135deg,#0ea5ff22,#7c4dff22)"></div>
+          <div class="project-body">
+            <h3>Personal Portfolio (This Site)</h3>
+            <p>Responsive single-page portfolio built with HTML, CSS & JS...</p>
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <div class="project-actions">
+              <a href="#" class="btn small">View code</a>
+              <a href="#" class="btn small ghost">Live demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="thumb" style="background-image:linear-gradient(135deg,#00d4ff22,#00ffa522)"></div>
+          <div class="project-body">
+            <h3>C++ Algorithms</h3>
+            <p>Collection of beginner-friendly programs and algorithm walkthroughs...</p>
+            <div class="project-tags"><span>C++</span><span>Algorithms</span></div>
+            <div class="project-actions"><a href="#" class="btn small">View repo</a></div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="thumb" style="background-image:linear-gradient(135deg,#ffd16622,#ef476f22)"></div>
+          <div class="project-body">
+            <h3>Kali Lab Writeups</h3>
+            <p>Practice labs and notes from ethical hacking exercises...</p>
+            <div class="project-tags"><span>Kali</span><span>Security</span></div>
+            <div class="project-actions"><a href="#" class="btn small">Read</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTENT / YOUTUBE -->
+    <section id="content" class="container section content reveal">
+      <h2>Content & YouTube</h2>
+      <p class="muted">Latest from my channel — tech guides, PC builds, and gaming content.</p>
+
+      <div class="media-grid">
+        <div class="video-embed">
+          <iframe width="560" height="315"
+            src="https://www.youtube.com/embed/6KXND7i3Scw?si=tqLYsdJB7IiLkgy1"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <div class="content-cards">
+        <div class="card-small"><h4>Video Tutorials</h4><p>Step-by-step guides on web development and cybersecurity.</p></div>
+        <div class="card-small"><h4>Gaming & Setup</h4><p>Hardware reviews, performance tips, and gaming setups.</p></div>
+        <div class="card-small"><h4>Quick Tips</h4><p>Short clips with tools and productivity tricks for students.</p></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="container section contact reveal">
+      <h2>Contact</h2>
+      <p class="muted">Want to collaborate, hire, or say hi? Drop a message below.</p>
+
+      <div class="contact-grid">
+        <form class="contact-form" action="#" method="post"
+          onsubmit="alert('This demo form does not send messages. Replace action with your form endpoint.');return false;">
+          <label><span>Name</span><input type="text" name="name" required placeholder="Your name" /></label>
+          <label><span>Email</span><input type="email" name="email" required placeholder="you@example.com" /></label>
+          <label><span>Message</span><textarea name="message" required rows="5" placeholder="Tell me about your project"></textarea></label>
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Send message</button>
+            <a class="btn ghost" href="mailto:hello@nana-kay.com">Or email me</a>
+          </div>
+        </form>
+
+        <aside class="contact-info">
+          <h3>Connect</h3>
+          <p><strong>Email</strong> hello@nana-kay.com</p>
+          <p><strong>YouTube</strong> King Kay</p>
+          <p><strong>GitHub</strong> /your-username</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Nana Kay • Built with HTML, CSS & JavaScript</p>
+      <nav class="footer-links">
+        <a href="#top">Top</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- ================= JS ================= -->
+  <script>
+    const words = ["Developer.", "Tech Creator.", "1st Year Cybersecurity Student."];
+    let i = 0, pos = 0, forward = true;
+    const el = document.getElementById('typewriter');
+
+    function typeTick() {
+      const word = words[i];
+      if (forward) {
+        pos++;
+        el.textContent = word.slice(0, pos);
+        if (pos === word.length) { forward = false; setTimeout(typeTick, 1200); return; }
+      } else {
+        pos--;
+        el.textContent = word.slice(0, pos);
+        if (pos === 0) { forward = true; i = (i + 1) % words.length; }
+      }
+      setTimeout(typeTick, forward ? 100 : 40);
+    }
+    setTimeout(typeTick, 400);
+
+    document.querySelector('.nav-toggle').addEventListener('click', () => {
+      document.querySelector('.nav-links').classList.toggle('open');
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          document.querySelector('.nav-links').classList.remove('open');
+        }
+      });
+    });
+
+    const reveals = document.querySelectorAll('.reveal');
+    function revealCheck() {
+      const windowBottom = window.innerHeight;
+      reveals.forEach(r => {
+        const top = r.getBoundingClientRect().top;
+        if (top < windowBottom - 80) r.classList.add('visible');
+      });
+    }
+    window.addEventListener('scroll', revealCheck);
+    revealCheck();
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
